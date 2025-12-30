@@ -1,0 +1,111 @@
+.import-instructions {
+  padding-left: 1.5rem;
+  line-height: 2;
+  color: #e0e0e0;
+}
+
+.import-instructions li {
+  margin-bottom: 0.5rem;
+}
+
+.import-instructions .link {
+  color: #4a9eff;
+  text-decoration: none;
+}
+
+.import-instructions .link:hover {
+  text-decoration: underline;
+}
+
+.format-info {
+  color: #e0e0e0;
+  margin-bottom: 1rem;
+}
+
+.format-list {
+  padding-left: 1.5rem;
+  line-height: 2;
+  color: #e0e0e0;
+  margin-bottom: 1rem;
+}
+
+.format-note {
+  color: #999;
+  font-size: 0.875rem;
+  font-style: italic;
+}
+
+.upload-area {
+  margin-bottom: 1rem;
+}
+
+.file-input {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #2a2a2a;
+  border: 2px dashed #444;
+  border-radius: 6px;
+  color: #e0e0e0;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+.file-input:hover {
+  border-color: #4a9eff;
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  background-color: #2a2a2a;
+  border-radius: 6px;
+  margin-top: 0.5rem;
+}
+
+.file-name {
+  color: #e0e0e0;
+  font-weight: 500;
+}
+
+.file-size {
+  color: #999;
+  font-size: 0.875rem;
+}
+
+.error-message {
+  padding: 1rem;
+  background-color: #3a1a1a;
+  border: 1px solid #ef4444;
+  border-radius: 6px;
+  color: #ff6b6b;
+  margin-bottom: 1rem;
+}
+
+.success-message {
+  padding: 1rem;
+  background-color: #1a3a1a;
+  border: 1px solid #10b981;
+  border-radius: 6px;
+  color: #6bff9f;
+  margin-bottom: 1rem;
+}
+
+.success-message small {
+  display: block;
+  margin-top: 0.5rem;
+  color: #4ade80;
+}
+
+.notes-list {
+  padding-left: 1.5rem;
+  line-height: 2;
+  color: #e0e0e0;
+}
+
+.notes-list li {
+  margin-bottom: 0.5rem;
+}
+
+
